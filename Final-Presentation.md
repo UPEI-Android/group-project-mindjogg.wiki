@@ -30,4 +30,3 @@ Should cover:
 * Viewing calendar
 * Adding new goal
 * Editing a goal
-* Deleting a goal
