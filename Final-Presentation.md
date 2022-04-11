@@ -1,6 +1,6 @@
 ## Outline
 
-### Intro:
+### Intro (Sontush):
 Explain the purpose of our app, any difficulties in making it, plan for after graduation
 
 ### Part 1: Account Management and Emergency Screen (Andrew)
